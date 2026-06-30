@@ -1,0 +1,6 @@
+{
+  "name": "Logo Up",
+  "description": "المنصة العربية المتكاملة لتصميم الشعارات وبناء الهويات البصرية الاحترافية بالذكاء الاصطناعي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
